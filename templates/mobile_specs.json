@@ -1,21 +1,22 @@
 {
   "repository": "learning-the-baseline",
-  "framework_version": "1.0.0",
+  "status": "paused_archive",
+  "note": "Early draft layout notes from a mobile wallpaper test. Not a binding specification across the repository.",
   "canvas": {
     "width_px": 1290,
     "height_px": 2796,
-    "color_hex": "#000000"
+    "background_hex": "#000000"
   },
-  "typography": {
+  "typography_test": {
     "font_family": "JetBrains Mono",
     "color_hex": "#FFFFFF",
     "rendering": "aliased_sharp"
   },
-  "zoning_constraints": {
-    "system_clock_buffer_top_px": 700,
-    "active_viewport_start_y_px": 1400,
-    "active_viewport_end_y_px": 1850,
-    "viewport_height_px": 450,
-    "system_home_indicator_bottom_px": 946
+  "vertical_layout_draft_px": {
+    "top_buffer_end_y": 700,
+    "text_band_start_y": 1400,
+    "text_band_end_y": 1850,
+    "text_band_height": 450,
+    "bottom_margin_from_1850_to_edge": 946
   }
 }
